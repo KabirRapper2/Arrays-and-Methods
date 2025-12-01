@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h1>JS Arrays And Methods</h1>
+    <h2>Arrays</h2>
+    <p id="MOUSE"></p>
+    <p id="TECH"></p>
+    <p id="METHODS"></p>
+    <script>
+        var tech = ["MacBook Pro", "Logitech MX Master 4", "Cannon EOS R7", "iPad Air"];
+        document.getElementById("MOUSE")
+            .innerHTML = tech[0];
+        document.getElementById("TECH")
+            .innerHTML = tech.join(", ");
+        tech.pop();
+        document.getElementById("METHODS")
+            .innerHTML = tech;   
+    </script>
+</body>
+
+</html>
